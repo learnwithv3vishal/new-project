@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://learnwithvishal.com/</loc><lastmod>2026-06-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://learnwithvishal.com/about</loc><lastmod>2026-06-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://learnwithvishal.com/contact</loc><lastmod>2026-06-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://learnwithvishal.com/courses/</loc><lastmod>2026-06-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://learnwithvishal.com/courses/data-analytics/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/data-science/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/digital-marketing/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/generative-ai/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/ai-engineering/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/full-stack-development/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/java-programming/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/graphic-designing/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/hrm-management/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://learnwithvishal.com/courses/excel-mastery/</loc><lastmod>2026-06-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

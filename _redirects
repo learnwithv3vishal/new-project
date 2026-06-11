@@ -1,0 +1,11 @@
+# API -> Netlify Functions (PayU, contact, etc.)
+/api/*            /.netlify/functions/:splat    200
+
+# New static Courses catalog — 200 rewrites only, NO 301 (prevents redirect loops).
+# Real files are served directly; these lines cover the no-trailing-slash form
+# (/courses and /courses/<slug>) by serving the matching index.html in place.
+/courses          /courses/index.html           200
+/courses/:slug    /courses/:slug/index.html     200
+
+# SPA fallback — every other route serves the React app.
+/*                /index.html                   200
